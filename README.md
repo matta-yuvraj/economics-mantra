@@ -33,3 +33,12 @@ The inquiry form needs no backend — it opens WhatsApp with the visitor's detai
 ## Sections
 
 Announcement ticker · Navbar · Hero (tutor photo slot) · Stats · Specialist-vs-mass-coaching comparison · Courses · Results wall of fame · Free PDF bank (filterable) · Teaching methodology · Free video lectures · Meet the mentor · Testimonials · Inquiry (WhatsApp) · Footer
+
+## Deployment (Vercel)
+
+This repo is connected to Vercel via GitHub — every push to `main` auto-deploys to production. No environment variables are required; the site is 100% static (no backend, no API keys).
+
+- **Framework preset:** Vite (auto-detected, also pinned in `vercel.json`)
+- **Build command:** `npm run build`
+- **Output directory:** `dist`
+- To deploy a change: edit → commit → `git push origin main` → Vercel picks it up automatically.
