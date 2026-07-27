@@ -1,6 +1,6 @@
 # Economics Mantra — Official Website
 
-Premium marketing site for **Economics Mantra by Jyoti Narula** (Yamuna Nagar, Haryana) — Class XI–XII Economics, CUET, CA Foundation, UPSC and UG/PG coaching.
+Premium marketing site for **Economics Mantra by Jyoti Narula** (Yamuna Nagar, Haryana) — Class XI–XII Economics, CUET and CA Foundation coaching.
 
 Built with React 19, Vite, Tailwind CSS v4 and Motion (animations).
 

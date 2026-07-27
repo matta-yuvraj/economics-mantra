@@ -108,26 +108,6 @@ export const COURSES: Course[] = [
     mode: "Online + Offline",
     emoji: "📊",
   },
-  {
-    title: "UPSC Economics",
-    subtitle: "Optional + GS",
-    description:
-      "Economics optional and GS-III economy coverage with current-affairs linkage and answer-writing mentorship.",
-    features: ["Optional papers I & II", "Answer-writing reviews", "Current affairs linkage"],
-    tags: ["UPSC CSE", "State PCS"],
-    mode: "Online",
-    emoji: "🏛️",
-  },
-  {
-    title: "UG & PG Economics",
-    subtitle: "BA / BBA / MA / M.Com / MBA",
-    description:
-      "Semester-wise coaching for university students — advanced theory, numericals and case-study application.",
-    features: ["Semester-wise coverage", "Advanced numericals", "Case-study practice"],
-    tags: ["BA (H)", "BBA / MBA", "MA / M.Com"],
-    mode: "Online + Offline",
-    emoji: "🎖️",
-  },
 ];
 
 export interface PdfItem {

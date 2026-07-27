@@ -133,7 +133,7 @@ export const Hero = () => {
             transition={{ duration: 0.7, delay: 0.25 }}
             className="mt-6 text-lg md:text-xl text-slate-600 dark:text-slate-400 max-w-xl leading-relaxed"
           >
-            Learn Class XI–XII Economics, CUET, CA Foundation & UPSC from{' '}
+            Learn Class XI–XII Economics, CUET & CA Foundation from{' '}
             <strong className="text-slate-800 dark:text-slate-200">Jyoti Narula</strong> — 27+ years of teaching, 100%
             results, and toppers every single year. Personal attention that no mass-coaching platform can match.
           </motion.p>
