@@ -52,7 +52,6 @@ export const Navbar = ({ darkMode, setDarkMode }: { darkMode: boolean; setDarkMo
           : 'bg-transparent'
       }`}
     >
-      {/* Scroll progress bar */}
       <motion.div
         className="absolute bottom-0 left-0 right-0 h-[2px] bg-gradient-to-r from-teal-deep to-brand-400 origin-left"
         style={{ scaleX: progress }}

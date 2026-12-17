@@ -3,10 +3,9 @@ import { Medal, Trophy } from 'lucide-react';
 import { TOPPERS, STATS } from '../config';
 import { Counter, Particles, Reveal, TiltCard } from './ui';
 
-/* Results — dark, gold-accented "wall of fame" */
+/* Results: toppers wall of fame */
 export const Results = () => (
   <section id="results" className="relative py-24 bg-ink-950 text-white overflow-hidden scroll-mt-24">
-    {/* Backdrop */}
     <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
       <div className="absolute inset-0 dot-grid opacity-30" />
       <div className="absolute -top-32 left-1/4 w-[30rem] h-[30rem] rounded-full bg-gold-500/10 blur-3xl animate-blob" />
@@ -34,7 +33,6 @@ export const Results = () => (
         </Reveal>
       </div>
 
-      {/* Headline numbers */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
         {STATS.map((stat, i) => (
           <motion.div
@@ -53,7 +51,6 @@ export const Results = () => (
         ))}
       </div>
 
-      {/* Topper cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {TOPPERS.map((topper, i) => (
           <motion.div

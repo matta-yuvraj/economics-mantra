@@ -4,8 +4,6 @@ import { CheckCircle2, Mail, MapPin, MessageCircle, Phone, Send } from 'lucide-r
 import { CONTACT, COURSES } from '../config';
 import { Reveal } from './ui';
 
-/* On submit the inquiry opens WhatsApp with a pre-filled message to the
-   institute's number — no backend needed, leads land straight on the phone. */
 export const Inquiry = () => {
   const [form, setForm] = useState({ name: '', phone: '', course: '', mode: 'Offline (Yamuna Nagar)', message: '' });
   const [sent, setSent] = useState(false);
@@ -38,14 +36,12 @@ export const Inquiry = () => {
 
   return (
     <section id="inquiry" className="relative py-24 overflow-hidden scroll-mt-24">
-      {/* Deep gradient backdrop */}
       <div className="absolute inset-0 bg-gradient-to-br from-teal-deep via-brand-800 to-ink-950" aria-hidden="true" />
       <div className="absolute inset-0 dot-grid opacity-20" aria-hidden="true" />
       <div className="absolute -top-32 right-0 w-[30rem] h-[30rem] rounded-full bg-brand-400/20 blur-3xl animate-blob" aria-hidden="true" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-14 items-center">
-          {/* Left — pitch + contact cards */}
           <div className="text-white">
             <Reveal>
               <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold tracking-widest uppercase bg-white/10 text-brand-200 border border-white/20 mb-6">
@@ -85,7 +81,6 @@ export const Inquiry = () => {
             </div>
           </div>
 
-          {/* Right — form */}
           <Reveal delay={0.15}>
             <div className="bg-white dark:bg-ink-900 rounded-[2rem] p-8 md:p-10 shadow-2xl relative overflow-hidden">
               <AnimatePresence mode="wait">

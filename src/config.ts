@@ -1,17 +1,10 @@
-/* ============================================================================
-   ECONOMICS MANTRA — SITE CONTENT CONFIG
-   Everything editable about the site lives in this one file.
-   ============================================================================ */
+// Site content. Everything editable lives in this file.
 
-/* ⭐⭐⭐ TUTOR PHOTO ⭐⭐⭐
-   To add Jyoti Ma'am's photo:
-   1. Create a folder named `public` in the project root (next to index.html).
-   2. Drop the photo in it, e.g.  public/tutor.jpg
-   3. Change the line below to:  export const TUTOR_PHOTO: string | null = "/tutor.jpg";
-   Until then, the site shows an elegant monogram placeholder. */
+// Tutor photo: put it in public/ (e.g. public/tutor.jpg) and set this to "/tutor.jpg".
+// null shows the monogram placeholder.
 export const TUTOR_PHOTO: string | null = null;
 
-/* Optional second photo used in the "Meet the Mentor" section (can be the same). */
+// Optional photo for the "Meet the Mentor" section.
 export const FOUNDER_PHOTO: string | null = null;
 
 export const CONTACT = {
@@ -137,7 +130,7 @@ export const PDF_BANK: PdfItem[] = [
 ];
 
 export interface Topper {
-  /* SAMPLE DATA — replace each entry with your real toppers. */
+  /* SAMPLE DATA, replace each entry with your real toppers. */
   name: string;
   score: string;
   exam: string;
@@ -155,7 +148,7 @@ export const TOPPERS: Topper[] = [
 ];
 
 export interface Testimonial {
-  /* SAMPLE DATA — replace with real student / parent testimonials. */
+  /* SAMPLE DATA, replace with real student / parent testimonials. */
   quote: string;
   name: string;
   role: string;

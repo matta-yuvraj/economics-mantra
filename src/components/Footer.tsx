@@ -134,7 +134,6 @@ export const FloatingWidgets = () => {
 
   return (
     <>
-      {/* WhatsApp */}
       <a
         href={`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent('Hello Economics Mantra! I want to know more about your courses.')}`}
         target="_blank"
@@ -151,7 +150,6 @@ export const FloatingWidgets = () => {
         </span>
       </a>
 
-      {/* Back to top */}
       <AnimatePresence>
         {showTop && (
           <motion.button

@@ -1,9 +1,6 @@
 import { useEffect, useState } from 'react';
 import { motion, useMotionValue, useSpring } from 'motion/react';
 
-/* Translucent brand-cyan cursor: a solid dot that tracks the pointer 1:1,
-   plus a translucent glowing ring that trails on a spring and grows over
-   interactive elements. Only active on precision pointers (mouse/trackpad). */
 export const CustomCursor = () => {
   const x = useMotionValue(-100);
   const y = useMotionValue(-100);
@@ -52,7 +49,6 @@ export const CustomCursor = () => {
 
   return (
     <>
-      {/* Trailing translucent ring */}
       <motion.div
         aria-hidden="true"
         className="fixed top-0 left-0 z-[9998] pointer-events-none w-10 h-10 -ml-5 -mt-5 rounded-full bg-brand-400/15 border border-brand-400/50 backdrop-blur-[1.5px] shadow-[0_0_22px_rgba(34,211,238,0.35)]"
@@ -63,7 +59,6 @@ export const CustomCursor = () => {
         }}
         transition={{ type: 'spring', stiffness: 300, damping: 22 }}
       />
-      {/* Center dot */}
       <motion.div
         aria-hidden="true"
         className="fixed top-0 left-0 z-[9999] pointer-events-none w-2 h-2 -ml-1 -mt-1 rounded-full bg-brand-400/90 shadow-[0_0_10px_rgba(34,211,238,0.8)]"

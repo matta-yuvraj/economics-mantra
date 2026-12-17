@@ -24,7 +24,7 @@ export const Reveal = ({
   </motion.div>
 );
 
-/* Animated number counter — counts up when scrolled into view */
+/* Animated number counter, counts up when scrolled into view */
 export const Counter = ({ value, suffix = '' }: { value: number; suffix?: string }) => {
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, margin: '-40px' });
@@ -98,7 +98,7 @@ export const SectionHeading = ({
   </div>
 );
 
-/* 3D tilt-on-hover card — follows the pointer with springy rotation */
+/* 3D tilt-on-hover card, follows the pointer with springy rotation */
 export const TiltCard = ({
   children,
   className = '',

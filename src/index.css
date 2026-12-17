@@ -7,7 +7,7 @@
   --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
   --font-serif: "Fraunces", ui-serif, Georgia, serif;
 
-  /* Brand — deep teal → cyan */
+  /* Brand, deep teal → cyan */
   --color-brand-50: #ECFEFF;
   --color-brand-100: #CFFAFE;
   --color-brand-200: #A5F3FC;
@@ -20,13 +20,13 @@
   --color-brand-900: #164E63;
   --color-teal-deep: #0F766E;
 
-  /* Gold — results & accolades */
+  /* Gold, results & accolades */
   --color-gold-300: #FCD34D;
   --color-gold-400: #FBBF24;
   --color-gold-500: #F59E0B;
   --color-gold-600: #D97706;
 
-  /* Ink — dark surfaces */
+  /* Ink, dark surfaces */
   --color-ink-800: #101B2E;
   --color-ink-900: #0A1322;
   --color-ink-950: #060B14;
@@ -138,7 +138,7 @@
   }
 }
 
-/* Custom translucent cursor — hide the native one on precision pointers */
+/* Custom cursor: hide the native one on mouse/trackpad */
 @media (pointer: fine) {
   html.has-custom-cursor,
   html.has-custom-cursor * {

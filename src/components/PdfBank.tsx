@@ -27,7 +27,6 @@ export const PdfBank = () => {
           description="Expertly crafted study material, distilled from 27+ years of teaching. Download, print, master."
         />
 
-        {/* Category filter tabs */}
         <div className="flex flex-wrap justify-center gap-2.5 mb-12">
           {PDF_CATEGORIES.map((cat) => (
             <button
@@ -51,7 +50,6 @@ export const PdfBank = () => {
           ))}
         </div>
 
-        {/* PDF cards */}
         <motion.div layout className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           <AnimatePresence mode="popLayout">
             {items.map((pdf) => (

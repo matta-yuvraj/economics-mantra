@@ -33,11 +33,8 @@ const FloatingBadge = ({
   </motion.div>
 );
 
-/* Tutor portrait — renders the photo from config, or an elegant placeholder
-   frame until the photo is added (see TUTOR_PHOTO in src/config.ts). */
 const TutorPortrait = () => (
   <div className="relative w-full max-w-md mx-auto">
-    {/* Rotating conic glow behind the frame */}
     <div className="absolute inset-6 rounded-[2.5rem] bg-gradient-to-tr from-teal-deep via-brand-400 to-gold-400 opacity-25 blur-2xl animate-spin-slow" aria-hidden="true" />
 
     <TiltCard max={6} scale={1.01} className="gradient-border relative rounded-[2.5rem] bg-white dark:bg-ink-900 shadow-2xl shadow-brand-900/20 overflow-hidden aspect-[4/5]">
@@ -55,7 +52,6 @@ const TutorPortrait = () => (
           <p className="text-xs text-slate-400 dark:text-slate-500 uppercase tracking-widest">27+ Years of Excellence</p>
         </div>
       )}
-      {/* Bottom caption bar — only over a real photo */}
       {TUTOR_PHOTO && (
         <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent p-5 pt-14">
           <p className="font-display font-bold text-white text-lg leading-tight">Jyoti Narula</p>
@@ -95,7 +91,6 @@ export const Hero = () => {
 
   return (
   <section className="relative overflow-hidden pt-10 md:pt-16 pb-24 md:pb-28">
-    {/* Background layers */}
     <div className="absolute inset-0 dot-grid opacity-60" aria-hidden="true" />
     <Particles />
     <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
@@ -106,7 +101,6 @@ export const Hero = () => {
 
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div className="grid lg:grid-cols-2 gap-16 lg:gap-10 items-center">
-        {/* Left — copy (drifts up slightly on scroll) */}
         <motion.div style={{ y: copyY }}>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -174,7 +168,6 @@ export const Hero = () => {
           </motion.div>
         </motion.div>
 
-        {/* Right — tutor portrait (parallax drift on scroll) */}
         <motion.div
           initial={{ opacity: 0, scale: 0.92 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -187,7 +180,6 @@ export const Hero = () => {
       </div>
     </div>
 
-    {/* Scroll-down indicator */}
     <motion.a
       href="#courses"
       aria-label="Scroll down"

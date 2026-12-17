@@ -17,7 +17,6 @@ export const Mentor = () => (
       <Reveal>
         <div className="glass-card rounded-[2.5rem] p-8 md:p-14">
           <div className="flex flex-col md:flex-row items-center gap-10 md:gap-14">
-            {/* Photo — uses FOUNDER_PHOTO from src/config.ts */}
             <div className="w-full md:w-2/5 shrink-0">
               <div className="gradient-border relative rounded-3xl overflow-hidden aspect-square max-w-xs mx-auto bg-white dark:bg-ink-900 shadow-2xl">
                 {FOUNDER_PHOTO ? (
